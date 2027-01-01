@@ -1,0 +1,1 @@
+Copyright (c) 2026 PDL Market 360 owner. All rights reserved. Third-party data and libraries keep their own terms (ISO code lists from Debian iso-codes, world-atlas, D3, topojson-client, Frankfurter).

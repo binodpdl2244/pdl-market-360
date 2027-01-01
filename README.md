@@ -1,26 +1,26 @@
-# PDL MARKET 360 — PWA package
+# PDL Market 360
+Static PWA. Run locally: `python3 -m http.server`. Test: `node --test`.
 
-This package is a static, installable web-app starter. It is designed for free static hosting (for example, GitHub Pages on a public repository), subject to the host's terms and limits.
+## Deploy
+Uploading the ZIP itself does nothing: extract it, and put the *contents* of `PDL_MARKET_360_FINAL/` in the repository root. Try it in a new branch or test repository first; do not delete existing files until the new site works.
 
-## Publish with GitHub Pages
-1. Create a **public** GitHub repository named `pdl-market-360`.
-2. Upload the *contents* of this ZIP to the repository root (not the ZIP file itself). The root must contain `index.html`, `app.js`, `data.js`, `styles.css`, `manifest.webmanifest`, `sw.js`, `assets/`, and `.github/`.
-3. Commit to the `main` branch.
-4. In repository Settings → Pages, choose **GitHub Actions** as the build/deployment source.
-5. Open Actions and wait for **Deploy PDL MARKET 360 PWA** to finish successfully.
-6. The public URL will appear in the deployment summary. Open it in Chrome (Android) or Safari (iPhone), then use the browser's install/Add to Home Screen command.
+1. Back up the current site in a branch such as `backup-old`.
+2. Upload these files to `main`, including the hidden `.github` folder.
+3. Settings > Pages > Source: **GitHub Actions**.
+4. Actions > "Fetch data and deploy" > Run workflow. Check its log: each source reports its series count or error. It then runs weekly.
 
-The GitHub account owner must perform these steps and authorize the repository. Do not upload secrets or private data. GitHub Pages is available on GitHub Free for public repositories; check current terms and usage limits before public/commercial use.
+## APK
+Actions > "Build debug APK" > Run workflow, then download the artifact. It is unsigned for stores (debug build).
 
-## Data integrity
-- `data.js` contains a dated AMPIS Nepal snapshot, not a live API connection. The date is stored in the data file and must remain visible.
-- The refresh button opens the official AMPIS source for manual checking. It does not claim to refresh app data automatically.
-- Only supported wholesale rows are included. Retail prices and unsupported commodities must remain "हाल डेटा प्राप्त छैन".
-- AMPIS explains that most participating markets use the midpoint of minimum/maximum values, while Kalimati uses an arithmetic mean; those measures are not perfectly comparable. See https://ampis.gov.np/technical-note.
-- Do not scrape AMPIS or imply automated synchronization unless the source provides a permitted stable interface and its terms allow the use.
+## iPhone
+Open the site in Safari > Share > Add to Home Screen.
 
-## Local preview
-Run `python3 -m http.server 8000` from this folder, then open `http://localhost:8000`.
+## Data and keys
+Kalimati is off by default: confirm the Board permits automated reading, then add repository variable `KALIMATI_ENABLED` = `true` (Settings > Secrets and variables > Actions > Variables). AMPIS also has an official mobile app, "AMPIS Nepal". No API keys. WFP data: HDX, CC BY-IGO. World Bank Pink Sheet: credit the World Bank. Add countries in `scripts/fetch.py`.
+AMPIS: no public API was found in one web search; use the link on the Data page and check permission before automating.
 
-## Current limitations
-This is a PWA, not a compiled Android APK. No live relay/backend, retail feed, international feed, historic time-series store, push-alert service, or native Android/iOS binary is included. No paid APIs or services are used by this package.
+## Extend
+- Product: add to `data/products.json`. Country: `data/countries.json`.
+- Language: add `locales/xx.json`, add the code to `data/languages.json` and `sw.js`.
+- Provider: add `providers/name.js` that returns records with the fields in `js/core.js`, call it from `js/app.js`, update `registry.js`. Check the source's terms first.
+- After changes, raise the cache name in `sw.js`.

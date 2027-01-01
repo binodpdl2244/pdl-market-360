@@ -1,0 +1,3760 @@
+[
+ {
+  "a2": "AW",
+  "a3": "ABW",
+  "num": "533",
+  "name": "Aruba",
+  "official": "Aruba",
+  "flag": "🇦🇼",
+  "region": "America",
+  "currencies": [
+   [
+    "AWG",
+    "Aruban Florin"
+   ]
+  ]
+ },
+ {
+  "a2": "AF",
+  "a3": "AFG",
+  "num": "004",
+  "name": "Afghanistan",
+  "official": "Islamic Republic of Afghanistan",
+  "flag": "🇦🇫",
+  "region": "Asia",
+  "currencies": [
+   [
+    "AFN",
+    "Afghani"
+   ]
+  ]
+ },
+ {
+  "a2": "AO",
+  "a3": "AGO",
+  "num": "024",
+  "name": "Angola",
+  "official": "Republic of Angola",
+  "flag": "🇦🇴",
+  "region": "Africa",
+  "currencies": [
+   [
+    "AOA",
+    "Kwanza"
+   ]
+  ]
+ },
+ {
+  "a2": "AI",
+  "a3": "AIA",
+  "num": "660",
+  "name": "Anguilla",
+  "official": "Anguilla",
+  "flag": "🇦🇮",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "AX",
+  "a3": "ALA",
+  "num": "248",
+  "name": "Åland Islands",
+  "official": "Åland Islands",
+  "flag": "🇦🇽",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "AL",
+  "a3": "ALB",
+  "num": "008",
+  "name": "Albania",
+  "official": "Republic of Albania",
+  "flag": "🇦🇱",
+  "region": "Europe",
+  "currencies": [
+   [
+    "ALL",
+    "Lek"
+   ]
+  ]
+ },
+ {
+  "a2": "AD",
+  "a3": "AND",
+  "num": "020",
+  "name": "Andorra",
+  "official": "Principality of Andorra",
+  "flag": "🇦🇩",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "AE",
+  "a3": "ARE",
+  "num": "784",
+  "name": "United Arab Emirates",
+  "official": "United Arab Emirates",
+  "flag": "🇦🇪",
+  "region": "Asia",
+  "currencies": [
+   [
+    "AED",
+    "UAE Dirham"
+   ]
+  ]
+ },
+ {
+  "a2": "AR",
+  "a3": "ARG",
+  "num": "032",
+  "name": "Argentina",
+  "official": "Argentine Republic",
+  "flag": "🇦🇷",
+  "region": "America",
+  "currencies": [
+   [
+    "ARS",
+    "Argentine Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "AM",
+  "a3": "ARM",
+  "num": "051",
+  "name": "Armenia",
+  "official": "Republic of Armenia",
+  "flag": "🇦🇲",
+  "region": "Asia",
+  "currencies": [
+   [
+    "AMD",
+    "Armenian Dram"
+   ]
+  ]
+ },
+ {
+  "a2": "AS",
+  "a3": "ASM",
+  "num": "016",
+  "name": "American Samoa",
+  "official": "American Samoa",
+  "flag": "🇦🇸",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "AQ",
+  "a3": "ATA",
+  "num": "010",
+  "name": "Antarctica",
+  "official": "Antarctica",
+  "flag": "🇦🇶",
+  "region": "Antarctica",
+  "currencies": []
+ },
+ {
+  "a2": "TF",
+  "a3": "ATF",
+  "num": "260",
+  "name": "French Southern Territories",
+  "official": "French Southern Territories",
+  "flag": "🇹🇫",
+  "region": "Indian",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "AG",
+  "a3": "ATG",
+  "num": "028",
+  "name": "Antigua and Barbuda",
+  "official": "Antigua and Barbuda",
+  "flag": "🇦🇬",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "AU",
+  "a3": "AUS",
+  "num": "036",
+  "name": "Australia",
+  "official": "Australia",
+  "flag": "🇦🇺",
+  "region": "Australia",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "AT",
+  "a3": "AUT",
+  "num": "040",
+  "name": "Austria",
+  "official": "Republic of Austria",
+  "flag": "🇦🇹",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "AZ",
+  "a3": "AZE",
+  "num": "031",
+  "name": "Azerbaijan",
+  "official": "Republic of Azerbaijan",
+  "flag": "🇦🇿",
+  "region": "Asia",
+  "currencies": [
+   [
+    "AZN",
+    "Azerbaijan Manat"
+   ]
+  ]
+ },
+ {
+  "a2": "BI",
+  "a3": "BDI",
+  "num": "108",
+  "name": "Burundi",
+  "official": "Republic of Burundi",
+  "flag": "🇧🇮",
+  "region": "Africa",
+  "currencies": [
+   [
+    "BIF",
+    "Burundi Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "BE",
+  "a3": "BEL",
+  "num": "056",
+  "name": "Belgium",
+  "official": "Kingdom of Belgium",
+  "flag": "🇧🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "BJ",
+  "a3": "BEN",
+  "num": "204",
+  "name": "Benin",
+  "official": "Republic of Benin",
+  "flag": "🇧🇯",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "BQ",
+  "a3": "BES",
+  "num": "535",
+  "name": "Bonaire, Sint Eustatius and Saba",
+  "official": "Bonaire, Sint Eustatius and Saba",
+  "flag": "🇧🇶",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "BF",
+  "a3": "BFA",
+  "num": "854",
+  "name": "Burkina Faso",
+  "official": "Burkina Faso",
+  "flag": "🇧🇫",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "BD",
+  "a3": "BGD",
+  "num": "050",
+  "name": "Bangladesh",
+  "official": "People's Republic of Bangladesh",
+  "flag": "🇧🇩",
+  "region": "Asia",
+  "currencies": [
+   [
+    "BDT",
+    "Taka"
+   ]
+  ]
+ },
+ {
+  "a2": "BG",
+  "a3": "BGR",
+  "num": "100",
+  "name": "Bulgaria",
+  "official": "Republic of Bulgaria",
+  "flag": "🇧🇬",
+  "region": "Europe",
+  "currencies": [
+   [
+    "BGN",
+    "Bulgarian Lev"
+   ]
+  ]
+ },
+ {
+  "a2": "BH",
+  "a3": "BHR",
+  "num": "048",
+  "name": "Bahrain",
+  "official": "Kingdom of Bahrain",
+  "flag": "🇧🇭",
+  "region": "Asia",
+  "currencies": [
+   [
+    "BHD",
+    "Bahraini Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "BS",
+  "a3": "BHS",
+  "num": "044",
+  "name": "Bahamas",
+  "official": "Commonwealth of the Bahamas",
+  "flag": "🇧🇸",
+  "region": "America",
+  "currencies": [
+   [
+    "BSD",
+    "Bahamian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "BA",
+  "a3": "BIH",
+  "num": "070",
+  "name": "Bosnia and Herzegovina",
+  "official": "Republic of Bosnia and Herzegovina",
+  "flag": "🇧🇦",
+  "region": "Europe",
+  "currencies": [
+   [
+    "BAM",
+    "Convertible Mark"
+   ]
+  ]
+ },
+ {
+  "a2": "BL",
+  "a3": "BLM",
+  "num": "652",
+  "name": "Saint Barthélemy",
+  "official": "Saint Barthélemy",
+  "flag": "🇧🇱",
+  "region": "America",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "BY",
+  "a3": "BLR",
+  "num": "112",
+  "name": "Belarus",
+  "official": "Republic of Belarus",
+  "flag": "🇧🇾",
+  "region": "Europe",
+  "currencies": [
+   [
+    "BYN",
+    "Belarusian Ruble"
+   ]
+  ]
+ },
+ {
+  "a2": "BZ",
+  "a3": "BLZ",
+  "num": "084",
+  "name": "Belize",
+  "official": "Belize",
+  "flag": "🇧🇿",
+  "region": "America",
+  "currencies": [
+   [
+    "BZD",
+    "Belize Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "BM",
+  "a3": "BMU",
+  "num": "060",
+  "name": "Bermuda",
+  "official": "Bermuda",
+  "flag": "🇧🇲",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "BMD",
+    "Bermudian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "BO",
+  "a3": "BOL",
+  "num": "068",
+  "name": "Bolivia",
+  "official": "Plurinational State of Bolivia",
+  "flag": "🇧🇴",
+  "region": "America",
+  "currencies": [
+   [
+    "BOB",
+    "Boliviano"
+   ]
+  ]
+ },
+ {
+  "a2": "BR",
+  "a3": "BRA",
+  "num": "076",
+  "name": "Brazil",
+  "official": "Federative Republic of Brazil",
+  "flag": "🇧🇷",
+  "region": "America",
+  "currencies": [
+   [
+    "BRL",
+    "Brazilian Real"
+   ]
+  ]
+ },
+ {
+  "a2": "BB",
+  "a3": "BRB",
+  "num": "052",
+  "name": "Barbados",
+  "official": "Barbados",
+  "flag": "🇧🇧",
+  "region": "America",
+  "currencies": [
+   [
+    "BBD",
+    "Barbados Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "BN",
+  "a3": "BRN",
+  "num": "096",
+  "name": "Brunei Darussalam",
+  "official": "Brunei Darussalam",
+  "flag": "🇧🇳",
+  "region": "Asia",
+  "currencies": [
+   [
+    "BND",
+    "Brunei Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "BT",
+  "a3": "BTN",
+  "num": "064",
+  "name": "Bhutan",
+  "official": "Kingdom of Bhutan",
+  "flag": "🇧🇹",
+  "region": "Asia",
+  "currencies": [
+   [
+    "INR",
+    "Indian Rupee"
+   ],
+   [
+    "BTN",
+    "Ngultrum"
+   ]
+  ]
+ },
+ {
+  "a2": "BV",
+  "a3": "BVT",
+  "num": "074",
+  "name": "Bouvet Island",
+  "official": "Bouvet Island",
+  "flag": "🇧🇻",
+  "region": "",
+  "currencies": [
+   [
+    "NOK",
+    "Norwegian Krone"
+   ]
+  ]
+ },
+ {
+  "a2": "BW",
+  "a3": "BWA",
+  "num": "072",
+  "name": "Botswana",
+  "official": "Republic of Botswana",
+  "flag": "🇧🇼",
+  "region": "Africa",
+  "currencies": [
+   [
+    "BWP",
+    "Pula"
+   ]
+  ]
+ },
+ {
+  "a2": "CF",
+  "a3": "CAF",
+  "num": "140",
+  "name": "Central African Republic",
+  "official": "Central African Republic",
+  "flag": "🇨🇫",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XAF",
+    "CFA Franc BEAC"
+   ]
+  ]
+ },
+ {
+  "a2": "CA",
+  "a3": "CAN",
+  "num": "124",
+  "name": "Canada",
+  "official": "Canada",
+  "flag": "🇨🇦",
+  "region": "America",
+  "currencies": [
+   [
+    "CAD",
+    "Canadian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "CC",
+  "a3": "CCK",
+  "num": "166",
+  "name": "Cocos (Keeling) Islands",
+  "official": "Cocos (Keeling) Islands",
+  "flag": "🇨🇨",
+  "region": "Indian",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "CH",
+  "a3": "CHE",
+  "num": "756",
+  "name": "Switzerland",
+  "official": "Swiss Confederation",
+  "flag": "🇨🇭",
+  "region": "Europe",
+  "currencies": [
+   [
+    "CHF",
+    "Swiss Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "CL",
+  "a3": "CHL",
+  "num": "152",
+  "name": "Chile",
+  "official": "Republic of Chile",
+  "flag": "🇨🇱",
+  "region": "America",
+  "currencies": [
+   [
+    "CLP",
+    "Chilean Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "CN",
+  "a3": "CHN",
+  "num": "156",
+  "name": "China",
+  "official": "People's Republic of China",
+  "flag": "🇨🇳",
+  "region": "Asia",
+  "currencies": [
+   [
+    "CNY",
+    "Yuan Renminbi"
+   ]
+  ]
+ },
+ {
+  "a2": "CI",
+  "a3": "CIV",
+  "num": "384",
+  "name": "Côte d'Ivoire",
+  "official": "Republic of Côte d'Ivoire",
+  "flag": "🇨🇮",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "CM",
+  "a3": "CMR",
+  "num": "120",
+  "name": "Cameroon",
+  "official": "Republic of Cameroon",
+  "flag": "🇨🇲",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XAF",
+    "CFA Franc BEAC"
+   ]
+  ]
+ },
+ {
+  "a2": "CD",
+  "a3": "COD",
+  "num": "180",
+  "name": "Congo, The Democratic Republic of the",
+  "official": "Congo, The Democratic Republic of the",
+  "flag": "🇨🇩",
+  "region": "Africa",
+  "currencies": [
+   [
+    "CDF",
+    "Congolese Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "CG",
+  "a3": "COG",
+  "num": "178",
+  "name": "Congo",
+  "official": "Republic of the Congo",
+  "flag": "🇨🇬",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XAF",
+    "CFA Franc BEAC"
+   ]
+  ]
+ },
+ {
+  "a2": "CK",
+  "a3": "COK",
+  "num": "184",
+  "name": "Cook Islands",
+  "official": "Cook Islands",
+  "flag": "🇨🇰",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "NZD",
+    "New Zealand Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "CO",
+  "a3": "COL",
+  "num": "170",
+  "name": "Colombia",
+  "official": "Republic of Colombia",
+  "flag": "🇨🇴",
+  "region": "America",
+  "currencies": [
+   [
+    "COP",
+    "Colombian Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "KM",
+  "a3": "COM",
+  "num": "174",
+  "name": "Comoros",
+  "official": "Union of the Comoros",
+  "flag": "🇰🇲",
+  "region": "Indian",
+  "currencies": [
+   [
+    "KMF",
+    "Comorian Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "CV",
+  "a3": "CPV",
+  "num": "132",
+  "name": "Cabo Verde",
+  "official": "Republic of Cabo Verde",
+  "flag": "🇨🇻",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "CVE",
+    "Cabo Verde Escudo"
+   ]
+  ]
+ },
+ {
+  "a2": "CR",
+  "a3": "CRI",
+  "num": "188",
+  "name": "Costa Rica",
+  "official": "Republic of Costa Rica",
+  "flag": "🇨🇷",
+  "region": "America",
+  "currencies": [
+   [
+    "CRC",
+    "Costa Rican Colon"
+   ]
+  ]
+ },
+ {
+  "a2": "CU",
+  "a3": "CUB",
+  "num": "192",
+  "name": "Cuba",
+  "official": "Republic of Cuba",
+  "flag": "🇨🇺",
+  "region": "America",
+  "currencies": [
+   [
+    "CUP",
+    "Cuban Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "CW",
+  "a3": "CUW",
+  "num": "531",
+  "name": "Curaçao",
+  "official": "Curaçao",
+  "flag": "🇨🇼",
+  "region": "America",
+  "currencies": [
+   [
+    "XCG",
+    "XCG"
+   ]
+  ]
+ },
+ {
+  "a2": "CX",
+  "a3": "CXR",
+  "num": "162",
+  "name": "Christmas Island",
+  "official": "Christmas Island",
+  "flag": "🇨🇽",
+  "region": "Indian",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "KY",
+  "a3": "CYM",
+  "num": "136",
+  "name": "Cayman Islands",
+  "official": "Cayman Islands",
+  "flag": "🇰🇾",
+  "region": "America",
+  "currencies": [
+   [
+    "KYD",
+    "Cayman Islands Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "CY",
+  "a3": "CYP",
+  "num": "196",
+  "name": "Cyprus",
+  "official": "Republic of Cyprus",
+  "flag": "🇨🇾",
+  "region": "Asia",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "CZ",
+  "a3": "CZE",
+  "num": "203",
+  "name": "Czechia",
+  "official": "Czech Republic",
+  "flag": "🇨🇿",
+  "region": "Europe",
+  "currencies": [
+   [
+    "CZK",
+    "Czech Koruna"
+   ]
+  ]
+ },
+ {
+  "a2": "DE",
+  "a3": "DEU",
+  "num": "276",
+  "name": "Germany",
+  "official": "Federal Republic of Germany",
+  "flag": "🇩🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "DJ",
+  "a3": "DJI",
+  "num": "262",
+  "name": "Djibouti",
+  "official": "Republic of Djibouti",
+  "flag": "🇩🇯",
+  "region": "Africa",
+  "currencies": [
+   [
+    "DJF",
+    "Djibouti Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "DM",
+  "a3": "DMA",
+  "num": "212",
+  "name": "Dominica",
+  "official": "Commonwealth of Dominica",
+  "flag": "🇩🇲",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "DK",
+  "a3": "DNK",
+  "num": "208",
+  "name": "Denmark",
+  "official": "Kingdom of Denmark",
+  "flag": "🇩🇰",
+  "region": "Europe",
+  "currencies": [
+   [
+    "DKK",
+    "Danish Krone"
+   ]
+  ]
+ },
+ {
+  "a2": "DO",
+  "a3": "DOM",
+  "num": "214",
+  "name": "Dominican Republic",
+  "official": "Dominican Republic",
+  "flag": "🇩🇴",
+  "region": "America",
+  "currencies": [
+   [
+    "DOP",
+    "Dominican Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "DZ",
+  "a3": "DZA",
+  "num": "012",
+  "name": "Algeria",
+  "official": "People's Democratic Republic of Algeria",
+  "flag": "🇩🇿",
+  "region": "Africa",
+  "currencies": [
+   [
+    "DZD",
+    "Algerian Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "EC",
+  "a3": "ECU",
+  "num": "218",
+  "name": "Ecuador",
+  "official": "Republic of Ecuador",
+  "flag": "🇪🇨",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "EG",
+  "a3": "EGY",
+  "num": "818",
+  "name": "Egypt",
+  "official": "Arab Republic of Egypt",
+  "flag": "🇪🇬",
+  "region": "Africa",
+  "currencies": [
+   [
+    "EGP",
+    "Egyptian Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "ER",
+  "a3": "ERI",
+  "num": "232",
+  "name": "Eritrea",
+  "official": "the State of Eritrea",
+  "flag": "🇪🇷",
+  "region": "Africa",
+  "currencies": [
+   [
+    "ERN",
+    "Nakfa"
+   ]
+  ]
+ },
+ {
+  "a2": "EH",
+  "a3": "ESH",
+  "num": "732",
+  "name": "Western Sahara",
+  "official": "Western Sahara",
+  "flag": "🇪🇭",
+  "region": "Africa",
+  "currencies": [
+   [
+    "MAD",
+    "Moroccan Dirham"
+   ]
+  ]
+ },
+ {
+  "a2": "ES",
+  "a3": "ESP",
+  "num": "724",
+  "name": "Spain",
+  "official": "Kingdom of Spain",
+  "flag": "🇪🇸",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "EE",
+  "a3": "EST",
+  "num": "233",
+  "name": "Estonia",
+  "official": "Republic of Estonia",
+  "flag": "🇪🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "ET",
+  "a3": "ETH",
+  "num": "231",
+  "name": "Ethiopia",
+  "official": "Federal Democratic Republic of Ethiopia",
+  "flag": "🇪🇹",
+  "region": "Africa",
+  "currencies": [
+   [
+    "ETB",
+    "Ethiopian Birr"
+   ]
+  ]
+ },
+ {
+  "a2": "FI",
+  "a3": "FIN",
+  "num": "246",
+  "name": "Finland",
+  "official": "Republic of Finland",
+  "flag": "🇫🇮",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "FJ",
+  "a3": "FJI",
+  "num": "242",
+  "name": "Fiji",
+  "official": "Republic of Fiji",
+  "flag": "🇫🇯",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "FJD",
+    "Fiji Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "FK",
+  "a3": "FLK",
+  "num": "238",
+  "name": "Falkland Islands (Malvinas)",
+  "official": "Falkland Islands (Malvinas)",
+  "flag": "🇫🇰",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "FKP",
+    "Falkland Islands Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "FR",
+  "a3": "FRA",
+  "num": "250",
+  "name": "France",
+  "official": "French Republic",
+  "flag": "🇫🇷",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "FO",
+  "a3": "FRO",
+  "num": "234",
+  "name": "Faroe Islands",
+  "official": "Faroe Islands",
+  "flag": "🇫🇴",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "DKK",
+    "Danish Krone"
+   ]
+  ]
+ },
+ {
+  "a2": "FM",
+  "a3": "FSM",
+  "num": "583",
+  "name": "Micronesia, Federated States of",
+  "official": "Federated States of Micronesia",
+  "flag": "🇫🇲",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "GA",
+  "a3": "GAB",
+  "num": "266",
+  "name": "Gabon",
+  "official": "Gabonese Republic",
+  "flag": "🇬🇦",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XAF",
+    "CFA Franc BEAC"
+   ]
+  ]
+ },
+ {
+  "a2": "GB",
+  "a3": "GBR",
+  "num": "826",
+  "name": "United Kingdom",
+  "official": "United Kingdom of Great Britain and Northern Ireland",
+  "flag": "🇬🇧",
+  "region": "Europe",
+  "currencies": [
+   [
+    "GBP",
+    "Pound Sterling"
+   ]
+  ]
+ },
+ {
+  "a2": "GE",
+  "a3": "GEO",
+  "num": "268",
+  "name": "Georgia",
+  "official": "Georgia",
+  "flag": "🇬🇪",
+  "region": "Asia",
+  "currencies": [
+   [
+    "GEL",
+    "Lari"
+   ]
+  ]
+ },
+ {
+  "a2": "GG",
+  "a3": "GGY",
+  "num": "831",
+  "name": "Guernsey",
+  "official": "Guernsey",
+  "flag": "🇬🇬",
+  "region": "Europe",
+  "currencies": [
+   [
+    "GBP",
+    "Pound Sterling"
+   ]
+  ]
+ },
+ {
+  "a2": "GH",
+  "a3": "GHA",
+  "num": "288",
+  "name": "Ghana",
+  "official": "Republic of Ghana",
+  "flag": "🇬🇭",
+  "region": "Africa",
+  "currencies": [
+   [
+    "GHS",
+    "Ghana Cedi"
+   ]
+  ]
+ },
+ {
+  "a2": "GI",
+  "a3": "GIB",
+  "num": "292",
+  "name": "Gibraltar",
+  "official": "Gibraltar",
+  "flag": "🇬🇮",
+  "region": "Europe",
+  "currencies": [
+   [
+    "GIP",
+    "Gibraltar Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "GN",
+  "a3": "GIN",
+  "num": "324",
+  "name": "Guinea",
+  "official": "Republic of Guinea",
+  "flag": "🇬🇳",
+  "region": "Africa",
+  "currencies": [
+   [
+    "GNF",
+    "Guinean Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "GP",
+  "a3": "GLP",
+  "num": "312",
+  "name": "Guadeloupe",
+  "official": "Guadeloupe",
+  "flag": "🇬🇵",
+  "region": "America",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "GM",
+  "a3": "GMB",
+  "num": "270",
+  "name": "Gambia",
+  "official": "Republic of the Gambia",
+  "flag": "🇬🇲",
+  "region": "Africa",
+  "currencies": [
+   [
+    "GMD",
+    "Dalasi"
+   ]
+  ]
+ },
+ {
+  "a2": "GW",
+  "a3": "GNB",
+  "num": "624",
+  "name": "Guinea-Bissau",
+  "official": "Republic of Guinea-Bissau",
+  "flag": "🇬🇼",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "GQ",
+  "a3": "GNQ",
+  "num": "226",
+  "name": "Equatorial Guinea",
+  "official": "Republic of Equatorial Guinea",
+  "flag": "🇬🇶",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XAF",
+    "CFA Franc BEAC"
+   ]
+  ]
+ },
+ {
+  "a2": "GR",
+  "a3": "GRC",
+  "num": "300",
+  "name": "Greece",
+  "official": "Hellenic Republic",
+  "flag": "🇬🇷",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "GD",
+  "a3": "GRD",
+  "num": "308",
+  "name": "Grenada",
+  "official": "Grenada",
+  "flag": "🇬🇩",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "GL",
+  "a3": "GRL",
+  "num": "304",
+  "name": "Greenland",
+  "official": "Greenland",
+  "flag": "🇬🇱",
+  "region": "America",
+  "currencies": [
+   [
+    "DKK",
+    "Danish Krone"
+   ]
+  ]
+ },
+ {
+  "a2": "GT",
+  "a3": "GTM",
+  "num": "320",
+  "name": "Guatemala",
+  "official": "Republic of Guatemala",
+  "flag": "🇬🇹",
+  "region": "America",
+  "currencies": [
+   [
+    "GTQ",
+    "Quetzal"
+   ]
+  ]
+ },
+ {
+  "a2": "GF",
+  "a3": "GUF",
+  "num": "254",
+  "name": "French Guiana",
+  "official": "French Guiana",
+  "flag": "🇬🇫",
+  "region": "America",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "GU",
+  "a3": "GUM",
+  "num": "316",
+  "name": "Guam",
+  "official": "Guam",
+  "flag": "🇬🇺",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "GY",
+  "a3": "GUY",
+  "num": "328",
+  "name": "Guyana",
+  "official": "Republic of Guyana",
+  "flag": "🇬🇾",
+  "region": "America",
+  "currencies": [
+   [
+    "GYD",
+    "Guyana Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "HK",
+  "a3": "HKG",
+  "num": "344",
+  "name": "Hong Kong",
+  "official": "Hong Kong Special Administrative Region of China",
+  "flag": "🇭🇰",
+  "region": "Asia",
+  "currencies": [
+   [
+    "HKD",
+    "Hong Kong Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "HM",
+  "a3": "HMD",
+  "num": "334",
+  "name": "Heard Island and McDonald Islands",
+  "official": "Heard Island and McDonald Islands",
+  "flag": "🇭🇲",
+  "region": "",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "HN",
+  "a3": "HND",
+  "num": "340",
+  "name": "Honduras",
+  "official": "Republic of Honduras",
+  "flag": "🇭🇳",
+  "region": "America",
+  "currencies": [
+   [
+    "HNL",
+    "Lempira"
+   ]
+  ]
+ },
+ {
+  "a2": "HR",
+  "a3": "HRV",
+  "num": "191",
+  "name": "Croatia",
+  "official": "Republic of Croatia",
+  "flag": "🇭🇷",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "HT",
+  "a3": "HTI",
+  "num": "332",
+  "name": "Haiti",
+  "official": "Republic of Haiti",
+  "flag": "🇭🇹",
+  "region": "America",
+  "currencies": [
+   [
+    "HTG",
+    "Gourde"
+   ],
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "HU",
+  "a3": "HUN",
+  "num": "348",
+  "name": "Hungary",
+  "official": "Hungary",
+  "flag": "🇭🇺",
+  "region": "Europe",
+  "currencies": [
+   [
+    "HUF",
+    "Forint"
+   ]
+  ]
+ },
+ {
+  "a2": "ID",
+  "a3": "IDN",
+  "num": "360",
+  "name": "Indonesia",
+  "official": "Republic of Indonesia",
+  "flag": "🇮🇩",
+  "region": "Asia",
+  "currencies": [
+   [
+    "IDR",
+    "Rupiah"
+   ]
+  ]
+ },
+ {
+  "a2": "IM",
+  "a3": "IMN",
+  "num": "833",
+  "name": "Isle of Man",
+  "official": "Isle of Man",
+  "flag": "🇮🇲",
+  "region": "Europe",
+  "currencies": [
+   [
+    "GBP",
+    "Pound Sterling"
+   ]
+  ]
+ },
+ {
+  "a2": "IN",
+  "a3": "IND",
+  "num": "356",
+  "name": "India",
+  "official": "Republic of India",
+  "flag": "🇮🇳",
+  "region": "Asia",
+  "currencies": [
+   [
+    "INR",
+    "Indian Rupee"
+   ]
+  ]
+ },
+ {
+  "a2": "IO",
+  "a3": "IOT",
+  "num": "086",
+  "name": "British Indian Ocean Territory",
+  "official": "British Indian Ocean Territory",
+  "flag": "🇮🇴",
+  "region": "Indian",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "IE",
+  "a3": "IRL",
+  "num": "372",
+  "name": "Ireland",
+  "official": "Ireland",
+  "flag": "🇮🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "IR",
+  "a3": "IRN",
+  "num": "364",
+  "name": "Iran",
+  "official": "Islamic Republic of Iran",
+  "flag": "🇮🇷",
+  "region": "Asia",
+  "currencies": [
+   [
+    "IRR",
+    "Iranian Rial"
+   ]
+  ]
+ },
+ {
+  "a2": "IQ",
+  "a3": "IRQ",
+  "num": "368",
+  "name": "Iraq",
+  "official": "Republic of Iraq",
+  "flag": "🇮🇶",
+  "region": "Asia",
+  "currencies": [
+   [
+    "IQD",
+    "Iraqi Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "IS",
+  "a3": "ISL",
+  "num": "352",
+  "name": "Iceland",
+  "official": "Republic of Iceland",
+  "flag": "🇮🇸",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "ISK",
+    "Iceland Krona"
+   ]
+  ]
+ },
+ {
+  "a2": "IL",
+  "a3": "ISR",
+  "num": "376",
+  "name": "Israel",
+  "official": "State of Israel",
+  "flag": "🇮🇱",
+  "region": "Asia",
+  "currencies": [
+   [
+    "ILS",
+    "New Israeli Sheqel"
+   ]
+  ]
+ },
+ {
+  "a2": "IT",
+  "a3": "ITA",
+  "num": "380",
+  "name": "Italy",
+  "official": "Italian Republic",
+  "flag": "🇮🇹",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "JM",
+  "a3": "JAM",
+  "num": "388",
+  "name": "Jamaica",
+  "official": "Jamaica",
+  "flag": "🇯🇲",
+  "region": "America",
+  "currencies": [
+   [
+    "JMD",
+    "Jamaican Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "JE",
+  "a3": "JEY",
+  "num": "832",
+  "name": "Jersey",
+  "official": "Jersey",
+  "flag": "🇯🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "GBP",
+    "Pound Sterling"
+   ]
+  ]
+ },
+ {
+  "a2": "JO",
+  "a3": "JOR",
+  "num": "400",
+  "name": "Jordan",
+  "official": "Hashemite Kingdom of Jordan",
+  "flag": "🇯🇴",
+  "region": "Asia",
+  "currencies": [
+   [
+    "JOD",
+    "Jordanian Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "JP",
+  "a3": "JPN",
+  "num": "392",
+  "name": "Japan",
+  "official": "Japan",
+  "flag": "🇯🇵",
+  "region": "Asia",
+  "currencies": [
+   [
+    "JPY",
+    "Yen"
+   ]
+  ]
+ },
+ {
+  "a2": "KZ",
+  "a3": "KAZ",
+  "num": "398",
+  "name": "Kazakhstan",
+  "official": "Republic of Kazakhstan",
+  "flag": "🇰🇿",
+  "region": "Asia",
+  "currencies": [
+   [
+    "KZT",
+    "Tenge"
+   ]
+  ]
+ },
+ {
+  "a2": "KE",
+  "a3": "KEN",
+  "num": "404",
+  "name": "Kenya",
+  "official": "Republic of Kenya",
+  "flag": "🇰🇪",
+  "region": "Africa",
+  "currencies": [
+   [
+    "KES",
+    "Kenyan Shilling"
+   ]
+  ]
+ },
+ {
+  "a2": "KG",
+  "a3": "KGZ",
+  "num": "417",
+  "name": "Kyrgyzstan",
+  "official": "Kyrgyz Republic",
+  "flag": "🇰🇬",
+  "region": "Asia",
+  "currencies": [
+   [
+    "KGS",
+    "Som"
+   ]
+  ]
+ },
+ {
+  "a2": "KH",
+  "a3": "KHM",
+  "num": "116",
+  "name": "Cambodia",
+  "official": "Kingdom of Cambodia",
+  "flag": "🇰🇭",
+  "region": "Asia",
+  "currencies": [
+   [
+    "KHR",
+    "Riel"
+   ]
+  ]
+ },
+ {
+  "a2": "KI",
+  "a3": "KIR",
+  "num": "296",
+  "name": "Kiribati",
+  "official": "Republic of Kiribati",
+  "flag": "🇰🇮",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "KN",
+  "a3": "KNA",
+  "num": "659",
+  "name": "Saint Kitts and Nevis",
+  "official": "Saint Kitts and Nevis",
+  "flag": "🇰🇳",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "KR",
+  "a3": "KOR",
+  "num": "410",
+  "name": "South Korea",
+  "official": "Korea, Republic of",
+  "flag": "🇰🇷",
+  "region": "Asia",
+  "currencies": [
+   [
+    "KRW",
+    "Won"
+   ]
+  ]
+ },
+ {
+  "a2": "KW",
+  "a3": "KWT",
+  "num": "414",
+  "name": "Kuwait",
+  "official": "State of Kuwait",
+  "flag": "🇰🇼",
+  "region": "Asia",
+  "currencies": [
+   [
+    "KWD",
+    "Kuwaiti Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "LA",
+  "a3": "LAO",
+  "num": "418",
+  "name": "Laos",
+  "official": "Lao People's Democratic Republic",
+  "flag": "🇱🇦",
+  "region": "Asia",
+  "currencies": [
+   [
+    "LAK",
+    "Lao Kip"
+   ]
+  ]
+ },
+ {
+  "a2": "LB",
+  "a3": "LBN",
+  "num": "422",
+  "name": "Lebanon",
+  "official": "Lebanese Republic",
+  "flag": "🇱🇧",
+  "region": "Asia",
+  "currencies": [
+   [
+    "LBP",
+    "Lebanese Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "LR",
+  "a3": "LBR",
+  "num": "430",
+  "name": "Liberia",
+  "official": "Republic of Liberia",
+  "flag": "🇱🇷",
+  "region": "Africa",
+  "currencies": [
+   [
+    "LRD",
+    "Liberian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "LY",
+  "a3": "LBY",
+  "num": "434",
+  "name": "Libya",
+  "official": "Libya",
+  "flag": "🇱🇾",
+  "region": "Africa",
+  "currencies": [
+   [
+    "LYD",
+    "Libyan Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "LC",
+  "a3": "LCA",
+  "num": "662",
+  "name": "Saint Lucia",
+  "official": "Saint Lucia",
+  "flag": "🇱🇨",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "LI",
+  "a3": "LIE",
+  "num": "438",
+  "name": "Liechtenstein",
+  "official": "Principality of Liechtenstein",
+  "flag": "🇱🇮",
+  "region": "Europe",
+  "currencies": [
+   [
+    "CHF",
+    "Swiss Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "LK",
+  "a3": "LKA",
+  "num": "144",
+  "name": "Sri Lanka",
+  "official": "Democratic Socialist Republic of Sri Lanka",
+  "flag": "🇱🇰",
+  "region": "Asia",
+  "currencies": [
+   [
+    "LKR",
+    "Sri Lanka Rupee"
+   ]
+  ]
+ },
+ {
+  "a2": "LS",
+  "a3": "LSO",
+  "num": "426",
+  "name": "Lesotho",
+  "official": "Kingdom of Lesotho",
+  "flag": "🇱🇸",
+  "region": "Africa",
+  "currencies": [
+   [
+    "ZAR",
+    "Rand"
+   ],
+   [
+    "LSL",
+    "Loti"
+   ]
+  ]
+ },
+ {
+  "a2": "LT",
+  "a3": "LTU",
+  "num": "440",
+  "name": "Lithuania",
+  "official": "Republic of Lithuania",
+  "flag": "🇱🇹",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "LU",
+  "a3": "LUX",
+  "num": "442",
+  "name": "Luxembourg",
+  "official": "Grand Duchy of Luxembourg",
+  "flag": "🇱🇺",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "LV",
+  "a3": "LVA",
+  "num": "428",
+  "name": "Latvia",
+  "official": "Republic of Latvia",
+  "flag": "🇱🇻",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "MO",
+  "a3": "MAC",
+  "num": "446",
+  "name": "Macao",
+  "official": "Macao Special Administrative Region of China",
+  "flag": "🇲🇴",
+  "region": "Asia",
+  "currencies": [
+   [
+    "MOP",
+    "Pataca"
+   ]
+  ]
+ },
+ {
+  "a2": "MF",
+  "a3": "MAF",
+  "num": "663",
+  "name": "Saint Martin (French part)",
+  "official": "Saint Martin (French part)",
+  "flag": "🇲🇫",
+  "region": "America",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "MA",
+  "a3": "MAR",
+  "num": "504",
+  "name": "Morocco",
+  "official": "Kingdom of Morocco",
+  "flag": "🇲🇦",
+  "region": "Africa",
+  "currencies": [
+   [
+    "MAD",
+    "Moroccan Dirham"
+   ]
+  ]
+ },
+ {
+  "a2": "MC",
+  "a3": "MCO",
+  "num": "492",
+  "name": "Monaco",
+  "official": "Principality of Monaco",
+  "flag": "🇲🇨",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "MD",
+  "a3": "MDA",
+  "num": "498",
+  "name": "Moldova",
+  "official": "Republic of Moldova",
+  "flag": "🇲🇩",
+  "region": "Europe",
+  "currencies": [
+   [
+    "MDL",
+    "Moldovan Leu"
+   ]
+  ]
+ },
+ {
+  "a2": "MG",
+  "a3": "MDG",
+  "num": "450",
+  "name": "Madagascar",
+  "official": "Republic of Madagascar",
+  "flag": "🇲🇬",
+  "region": "Indian",
+  "currencies": [
+   [
+    "MGA",
+    "Malagasy Ariary"
+   ]
+  ]
+ },
+ {
+  "a2": "MV",
+  "a3": "MDV",
+  "num": "462",
+  "name": "Maldives",
+  "official": "Republic of Maldives",
+  "flag": "🇲🇻",
+  "region": "Indian",
+  "currencies": [
+   [
+    "MVR",
+    "Rufiyaa"
+   ]
+  ]
+ },
+ {
+  "a2": "MX",
+  "a3": "MEX",
+  "num": "484",
+  "name": "Mexico",
+  "official": "United Mexican States",
+  "flag": "🇲🇽",
+  "region": "America",
+  "currencies": [
+   [
+    "MXN",
+    "Mexican Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "MH",
+  "a3": "MHL",
+  "num": "584",
+  "name": "Marshall Islands",
+  "official": "Republic of the Marshall Islands",
+  "flag": "🇲🇭",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "MK",
+  "a3": "MKD",
+  "num": "807",
+  "name": "North Macedonia",
+  "official": "Republic of North Macedonia",
+  "flag": "🇲🇰",
+  "region": "Europe",
+  "currencies": [
+   [
+    "MKD",
+    "Denar"
+   ]
+  ]
+ },
+ {
+  "a2": "ML",
+  "a3": "MLI",
+  "num": "466",
+  "name": "Mali",
+  "official": "Republic of Mali",
+  "flag": "🇲🇱",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "MT",
+  "a3": "MLT",
+  "num": "470",
+  "name": "Malta",
+  "official": "Republic of Malta",
+  "flag": "🇲🇹",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "MM",
+  "a3": "MMR",
+  "num": "104",
+  "name": "Myanmar",
+  "official": "Republic of Myanmar",
+  "flag": "🇲🇲",
+  "region": "Asia",
+  "currencies": [
+   [
+    "MMK",
+    "Kyat"
+   ]
+  ]
+ },
+ {
+  "a2": "ME",
+  "a3": "MNE",
+  "num": "499",
+  "name": "Montenegro",
+  "official": "Montenegro",
+  "flag": "🇲🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "MN",
+  "a3": "MNG",
+  "num": "496",
+  "name": "Mongolia",
+  "official": "Mongolia",
+  "flag": "🇲🇳",
+  "region": "Asia",
+  "currencies": [
+   [
+    "MNT",
+    "Tugrik"
+   ]
+  ]
+ },
+ {
+  "a2": "MP",
+  "a3": "MNP",
+  "num": "580",
+  "name": "Northern Mariana Islands",
+  "official": "Commonwealth of the Northern Mariana Islands",
+  "flag": "🇲🇵",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "MZ",
+  "a3": "MOZ",
+  "num": "508",
+  "name": "Mozambique",
+  "official": "Republic of Mozambique",
+  "flag": "🇲🇿",
+  "region": "Africa",
+  "currencies": [
+   [
+    "MZN",
+    "Mozambique Metical"
+   ]
+  ]
+ },
+ {
+  "a2": "MR",
+  "a3": "MRT",
+  "num": "478",
+  "name": "Mauritania",
+  "official": "Islamic Republic of Mauritania",
+  "flag": "🇲🇷",
+  "region": "Africa",
+  "currencies": [
+   [
+    "MRU",
+    "Ouguiya"
+   ]
+  ]
+ },
+ {
+  "a2": "MS",
+  "a3": "MSR",
+  "num": "500",
+  "name": "Montserrat",
+  "official": "Montserrat",
+  "flag": "🇲🇸",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "MQ",
+  "a3": "MTQ",
+  "num": "474",
+  "name": "Martinique",
+  "official": "Martinique",
+  "flag": "🇲🇶",
+  "region": "America",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "MU",
+  "a3": "MUS",
+  "num": "480",
+  "name": "Mauritius",
+  "official": "Republic of Mauritius",
+  "flag": "🇲🇺",
+  "region": "Indian",
+  "currencies": [
+   [
+    "MUR",
+    "Mauritius Rupee"
+   ]
+  ]
+ },
+ {
+  "a2": "MW",
+  "a3": "MWI",
+  "num": "454",
+  "name": "Malawi",
+  "official": "Republic of Malawi",
+  "flag": "🇲🇼",
+  "region": "Africa",
+  "currencies": [
+   [
+    "MWK",
+    "Malawi Kwacha"
+   ]
+  ]
+ },
+ {
+  "a2": "MY",
+  "a3": "MYS",
+  "num": "458",
+  "name": "Malaysia",
+  "official": "Malaysia",
+  "flag": "🇲🇾",
+  "region": "Asia",
+  "currencies": [
+   [
+    "MYR",
+    "Malaysian Ringgit"
+   ]
+  ]
+ },
+ {
+  "a2": "YT",
+  "a3": "MYT",
+  "num": "175",
+  "name": "Mayotte",
+  "official": "Mayotte",
+  "flag": "🇾🇹",
+  "region": "Indian",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "NA",
+  "a3": "NAM",
+  "num": "516",
+  "name": "Namibia",
+  "official": "Republic of Namibia",
+  "flag": "🇳🇦",
+  "region": "Africa",
+  "currencies": [
+   [
+    "ZAR",
+    "Rand"
+   ],
+   [
+    "NAD",
+    "Namibia Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "NC",
+  "a3": "NCL",
+  "num": "540",
+  "name": "New Caledonia",
+  "official": "New Caledonia",
+  "flag": "🇳🇨",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "XPF",
+    "CFP Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "NE",
+  "a3": "NER",
+  "num": "562",
+  "name": "Niger",
+  "official": "Republic of the Niger",
+  "flag": "🇳🇪",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "NF",
+  "a3": "NFK",
+  "num": "574",
+  "name": "Norfolk Island",
+  "official": "Norfolk Island",
+  "flag": "🇳🇫",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "NG",
+  "a3": "NGA",
+  "num": "566",
+  "name": "Nigeria",
+  "official": "Federal Republic of Nigeria",
+  "flag": "🇳🇬",
+  "region": "Africa",
+  "currencies": [
+   [
+    "NGN",
+    "Naira"
+   ]
+  ]
+ },
+ {
+  "a2": "NI",
+  "a3": "NIC",
+  "num": "558",
+  "name": "Nicaragua",
+  "official": "Republic of Nicaragua",
+  "flag": "🇳🇮",
+  "region": "America",
+  "currencies": [
+   [
+    "NIO",
+    "Cordoba Oro"
+   ]
+  ]
+ },
+ {
+  "a2": "NU",
+  "a3": "NIU",
+  "num": "570",
+  "name": "Niue",
+  "official": "Niue",
+  "flag": "🇳🇺",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "NZD",
+    "New Zealand Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "NL",
+  "a3": "NLD",
+  "num": "528",
+  "name": "Netherlands",
+  "official": "Kingdom of the Netherlands",
+  "flag": "🇳🇱",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "NO",
+  "a3": "NOR",
+  "num": "578",
+  "name": "Norway",
+  "official": "Kingdom of Norway",
+  "flag": "🇳🇴",
+  "region": "Europe",
+  "currencies": [
+   [
+    "NOK",
+    "Norwegian Krone"
+   ]
+  ]
+ },
+ {
+  "a2": "NP",
+  "a3": "NPL",
+  "num": "524",
+  "name": "Nepal",
+  "official": "Federal Democratic Republic of Nepal",
+  "flag": "🇳🇵",
+  "region": "Asia",
+  "currencies": [
+   [
+    "NPR",
+    "Nepalese Rupee"
+   ]
+  ]
+ },
+ {
+  "a2": "NR",
+  "a3": "NRU",
+  "num": "520",
+  "name": "Nauru",
+  "official": "Republic of Nauru",
+  "flag": "🇳🇷",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "NZ",
+  "a3": "NZL",
+  "num": "554",
+  "name": "New Zealand",
+  "official": "New Zealand",
+  "flag": "🇳🇿",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "NZD",
+    "New Zealand Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "OM",
+  "a3": "OMN",
+  "num": "512",
+  "name": "Oman",
+  "official": "Sultanate of Oman",
+  "flag": "🇴🇲",
+  "region": "Asia",
+  "currencies": [
+   [
+    "OMR",
+    "Rial Omani"
+   ]
+  ]
+ },
+ {
+  "a2": "PK",
+  "a3": "PAK",
+  "num": "586",
+  "name": "Pakistan",
+  "official": "Islamic Republic of Pakistan",
+  "flag": "🇵🇰",
+  "region": "Asia",
+  "currencies": [
+   [
+    "PKR",
+    "Pakistan Rupee"
+   ]
+  ]
+ },
+ {
+  "a2": "PA",
+  "a3": "PAN",
+  "num": "591",
+  "name": "Panama",
+  "official": "Republic of Panama",
+  "flag": "🇵🇦",
+  "region": "America",
+  "currencies": [
+   [
+    "PAB",
+    "Balboa"
+   ],
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "PN",
+  "a3": "PCN",
+  "num": "612",
+  "name": "Pitcairn",
+  "official": "Pitcairn",
+  "flag": "🇵🇳",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "NZD",
+    "New Zealand Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "PE",
+  "a3": "PER",
+  "num": "604",
+  "name": "Peru",
+  "official": "Republic of Peru",
+  "flag": "🇵🇪",
+  "region": "America",
+  "currencies": [
+   [
+    "PEN",
+    "Sol"
+   ]
+  ]
+ },
+ {
+  "a2": "PH",
+  "a3": "PHL",
+  "num": "608",
+  "name": "Philippines",
+  "official": "Republic of the Philippines",
+  "flag": "🇵🇭",
+  "region": "Asia",
+  "currencies": [
+   [
+    "PHP",
+    "Philippine Peso"
+   ]
+  ]
+ },
+ {
+  "a2": "PW",
+  "a3": "PLW",
+  "num": "585",
+  "name": "Palau",
+  "official": "Republic of Palau",
+  "flag": "🇵🇼",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "PG",
+  "a3": "PNG",
+  "num": "598",
+  "name": "Papua New Guinea",
+  "official": "Independent State of Papua New Guinea",
+  "flag": "🇵🇬",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "PGK",
+    "Kina"
+   ]
+  ]
+ },
+ {
+  "a2": "PL",
+  "a3": "POL",
+  "num": "616",
+  "name": "Poland",
+  "official": "Republic of Poland",
+  "flag": "🇵🇱",
+  "region": "Europe",
+  "currencies": [
+   [
+    "PLN",
+    "Zloty"
+   ]
+  ]
+ },
+ {
+  "a2": "PR",
+  "a3": "PRI",
+  "num": "630",
+  "name": "Puerto Rico",
+  "official": "Puerto Rico",
+  "flag": "🇵🇷",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "KP",
+  "a3": "PRK",
+  "num": "408",
+  "name": "North Korea",
+  "official": "Democratic People's Republic of Korea",
+  "flag": "🇰🇵",
+  "region": "Asia",
+  "currencies": [
+   [
+    "KPW",
+    "North Korean Won"
+   ]
+  ]
+ },
+ {
+  "a2": "PT",
+  "a3": "PRT",
+  "num": "620",
+  "name": "Portugal",
+  "official": "Portuguese Republic",
+  "flag": "🇵🇹",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "PY",
+  "a3": "PRY",
+  "num": "600",
+  "name": "Paraguay",
+  "official": "Republic of Paraguay",
+  "flag": "🇵🇾",
+  "region": "America",
+  "currencies": [
+   [
+    "PYG",
+    "Guarani"
+   ]
+  ]
+ },
+ {
+  "a2": "PS",
+  "a3": "PSE",
+  "num": "275",
+  "name": "Palestine, State of",
+  "official": "the State of Palestine",
+  "flag": "🇵🇸",
+  "region": "Asia",
+  "currencies": [
+   [
+    "ILS",
+    "New Israeli Sheqel"
+   ],
+   [
+    "JOD",
+    "Jordanian Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "PF",
+  "a3": "PYF",
+  "num": "258",
+  "name": "French Polynesia",
+  "official": "French Polynesia",
+  "flag": "🇵🇫",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "XPF",
+    "CFP Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "QA",
+  "a3": "QAT",
+  "num": "634",
+  "name": "Qatar",
+  "official": "State of Qatar",
+  "flag": "🇶🇦",
+  "region": "Asia",
+  "currencies": [
+   [
+    "QAR",
+    "Qatari Rial"
+   ]
+  ]
+ },
+ {
+  "a2": "RE",
+  "a3": "REU",
+  "num": "638",
+  "name": "Réunion",
+  "official": "Réunion",
+  "flag": "🇷🇪",
+  "region": "Indian",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "RO",
+  "a3": "ROU",
+  "num": "642",
+  "name": "Romania",
+  "official": "Romania",
+  "flag": "🇷🇴",
+  "region": "Europe",
+  "currencies": [
+   [
+    "RON",
+    "Romanian Leu"
+   ]
+  ]
+ },
+ {
+  "a2": "RU",
+  "a3": "RUS",
+  "num": "643",
+  "name": "Russian Federation",
+  "official": "Russian Federation",
+  "flag": "🇷🇺",
+  "region": "Europe",
+  "currencies": [
+   [
+    "RUB",
+    "Russian Ruble"
+   ]
+  ]
+ },
+ {
+  "a2": "RW",
+  "a3": "RWA",
+  "num": "646",
+  "name": "Rwanda",
+  "official": "Rwandese Republic",
+  "flag": "🇷🇼",
+  "region": "Africa",
+  "currencies": [
+   [
+    "RWF",
+    "Rwanda Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "SA",
+  "a3": "SAU",
+  "num": "682",
+  "name": "Saudi Arabia",
+  "official": "Kingdom of Saudi Arabia",
+  "flag": "🇸🇦",
+  "region": "Asia",
+  "currencies": [
+   [
+    "SAR",
+    "Saudi Riyal"
+   ]
+  ]
+ },
+ {
+  "a2": "SD",
+  "a3": "SDN",
+  "num": "729",
+  "name": "Sudan",
+  "official": "Republic of the Sudan",
+  "flag": "🇸🇩",
+  "region": "Africa",
+  "currencies": [
+   [
+    "SDG",
+    "Sudanese Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "SN",
+  "a3": "SEN",
+  "num": "686",
+  "name": "Senegal",
+  "official": "Republic of Senegal",
+  "flag": "🇸🇳",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "SG",
+  "a3": "SGP",
+  "num": "702",
+  "name": "Singapore",
+  "official": "Republic of Singapore",
+  "flag": "🇸🇬",
+  "region": "Asia",
+  "currencies": [
+   [
+    "SGD",
+    "Singapore Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "GS",
+  "a3": "SGS",
+  "num": "239",
+  "name": "South Georgia and the South Sandwich Islands",
+  "official": "South Georgia and the South Sandwich Islands",
+  "flag": "🇬🇸",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "GBP",
+    "Pound Sterling"
+   ]
+  ]
+ },
+ {
+  "a2": "SH",
+  "a3": "SHN",
+  "num": "654",
+  "name": "Saint Helena, Ascension and Tristan da Cunha",
+  "official": "Saint Helena, Ascension and Tristan da Cunha",
+  "flag": "🇸🇭",
+  "region": "Atlantic",
+  "currencies": [
+   [
+    "SHP",
+    "Saint Helena Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "SJ",
+  "a3": "SJM",
+  "num": "744",
+  "name": "Svalbard and Jan Mayen",
+  "official": "Svalbard and Jan Mayen",
+  "flag": "🇸🇯",
+  "region": "Arctic",
+  "currencies": [
+   [
+    "NOK",
+    "Norwegian Krone"
+   ]
+  ]
+ },
+ {
+  "a2": "SB",
+  "a3": "SLB",
+  "num": "090",
+  "name": "Solomon Islands",
+  "official": "Solomon Islands",
+  "flag": "🇸🇧",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "SBD",
+    "Solomon Islands Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "SL",
+  "a3": "SLE",
+  "num": "694",
+  "name": "Sierra Leone",
+  "official": "Republic of Sierra Leone",
+  "flag": "🇸🇱",
+  "region": "Africa",
+  "currencies": [
+   [
+    "SLE",
+    "Leone"
+   ]
+  ]
+ },
+ {
+  "a2": "SV",
+  "a3": "SLV",
+  "num": "222",
+  "name": "El Salvador",
+  "official": "Republic of El Salvador",
+  "flag": "🇸🇻",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "SM",
+  "a3": "SMR",
+  "num": "674",
+  "name": "San Marino",
+  "official": "Republic of San Marino",
+  "flag": "🇸🇲",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "SO",
+  "a3": "SOM",
+  "num": "706",
+  "name": "Somalia",
+  "official": "Federal Republic of Somalia",
+  "flag": "🇸🇴",
+  "region": "Africa",
+  "currencies": [
+   [
+    "SOS",
+    "Somali Shilling"
+   ]
+  ]
+ },
+ {
+  "a2": "PM",
+  "a3": "SPM",
+  "num": "666",
+  "name": "Saint Pierre and Miquelon",
+  "official": "Saint Pierre and Miquelon",
+  "flag": "🇵🇲",
+  "region": "America",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "RS",
+  "a3": "SRB",
+  "num": "688",
+  "name": "Serbia",
+  "official": "Republic of Serbia",
+  "flag": "🇷🇸",
+  "region": "Europe",
+  "currencies": [
+   [
+    "RSD",
+    "Serbian Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "SS",
+  "a3": "SSD",
+  "num": "728",
+  "name": "South Sudan",
+  "official": "Republic of South Sudan",
+  "flag": "🇸🇸",
+  "region": "Africa",
+  "currencies": [
+   [
+    "SSP",
+    "South Sudanese Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "ST",
+  "a3": "STP",
+  "num": "678",
+  "name": "Sao Tome and Principe",
+  "official": "Democratic Republic of Sao Tome and Principe",
+  "flag": "🇸🇹",
+  "region": "Africa",
+  "currencies": [
+   [
+    "STN",
+    "Dobra"
+   ]
+  ]
+ },
+ {
+  "a2": "SR",
+  "a3": "SUR",
+  "num": "740",
+  "name": "Suriname",
+  "official": "Republic of Suriname",
+  "flag": "🇸🇷",
+  "region": "America",
+  "currencies": [
+   [
+    "SRD",
+    "Surinam Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "SK",
+  "a3": "SVK",
+  "num": "703",
+  "name": "Slovakia",
+  "official": "Slovak Republic",
+  "flag": "🇸🇰",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "SI",
+  "a3": "SVN",
+  "num": "705",
+  "name": "Slovenia",
+  "official": "Republic of Slovenia",
+  "flag": "🇸🇮",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "SE",
+  "a3": "SWE",
+  "num": "752",
+  "name": "Sweden",
+  "official": "Kingdom of Sweden",
+  "flag": "🇸🇪",
+  "region": "Europe",
+  "currencies": [
+   [
+    "SEK",
+    "Swedish Krona"
+   ]
+  ]
+ },
+ {
+  "a2": "SZ",
+  "a3": "SWZ",
+  "num": "748",
+  "name": "Eswatini",
+  "official": "Kingdom of Eswatini",
+  "flag": "🇸🇿",
+  "region": "Africa",
+  "currencies": [
+   [
+    "SZL",
+    "Lilangeni"
+   ]
+  ]
+ },
+ {
+  "a2": "SX",
+  "a3": "SXM",
+  "num": "534",
+  "name": "Sint Maarten (Dutch part)",
+  "official": "Sint Maarten (Dutch part)",
+  "flag": "🇸🇽",
+  "region": "America",
+  "currencies": [
+   [
+    "XCG",
+    "XCG"
+   ]
+  ]
+ },
+ {
+  "a2": "SC",
+  "a3": "SYC",
+  "num": "690",
+  "name": "Seychelles",
+  "official": "Republic of Seychelles",
+  "flag": "🇸🇨",
+  "region": "Indian",
+  "currencies": [
+   [
+    "SCR",
+    "Seychelles Rupee"
+   ]
+  ]
+ },
+ {
+  "a2": "SY",
+  "a3": "SYR",
+  "num": "760",
+  "name": "Syria",
+  "official": "Syrian Arab Republic",
+  "flag": "🇸🇾",
+  "region": "Asia",
+  "currencies": [
+   [
+    "SYP",
+    "Syrian Pound"
+   ]
+  ]
+ },
+ {
+  "a2": "TC",
+  "a3": "TCA",
+  "num": "796",
+  "name": "Turks and Caicos Islands",
+  "official": "Turks and Caicos Islands",
+  "flag": "🇹🇨",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "TD",
+  "a3": "TCD",
+  "num": "148",
+  "name": "Chad",
+  "official": "Republic of Chad",
+  "flag": "🇹🇩",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XAF",
+    "CFA Franc BEAC"
+   ]
+  ]
+ },
+ {
+  "a2": "TG",
+  "a3": "TGO",
+  "num": "768",
+  "name": "Togo",
+  "official": "Togolese Republic",
+  "flag": "🇹🇬",
+  "region": "Africa",
+  "currencies": [
+   [
+    "XOF",
+    "CFA Franc BCEAO"
+   ]
+  ]
+ },
+ {
+  "a2": "TH",
+  "a3": "THA",
+  "num": "764",
+  "name": "Thailand",
+  "official": "Kingdom of Thailand",
+  "flag": "🇹🇭",
+  "region": "Asia",
+  "currencies": [
+   [
+    "THB",
+    "Baht"
+   ]
+  ]
+ },
+ {
+  "a2": "TJ",
+  "a3": "TJK",
+  "num": "762",
+  "name": "Tajikistan",
+  "official": "Republic of Tajikistan",
+  "flag": "🇹🇯",
+  "region": "Asia",
+  "currencies": [
+   [
+    "TJS",
+    "Somoni"
+   ]
+  ]
+ },
+ {
+  "a2": "TK",
+  "a3": "TKL",
+  "num": "772",
+  "name": "Tokelau",
+  "official": "Tokelau",
+  "flag": "🇹🇰",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "NZD",
+    "New Zealand Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "TM",
+  "a3": "TKM",
+  "num": "795",
+  "name": "Turkmenistan",
+  "official": "Turkmenistan",
+  "flag": "🇹🇲",
+  "region": "Asia",
+  "currencies": [
+   [
+    "TMT",
+    "Turkmenistan New Manat"
+   ]
+  ]
+ },
+ {
+  "a2": "TL",
+  "a3": "TLS",
+  "num": "626",
+  "name": "Timor-Leste",
+  "official": "Democratic Republic of Timor-Leste",
+  "flag": "🇹🇱",
+  "region": "Asia",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "TO",
+  "a3": "TON",
+  "num": "776",
+  "name": "Tonga",
+  "official": "Kingdom of Tonga",
+  "flag": "🇹🇴",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "TOP",
+    "Pa’anga"
+   ]
+  ]
+ },
+ {
+  "a2": "TT",
+  "a3": "TTO",
+  "num": "780",
+  "name": "Trinidad and Tobago",
+  "official": "Republic of Trinidad and Tobago",
+  "flag": "🇹🇹",
+  "region": "America",
+  "currencies": [
+   [
+    "TTD",
+    "Trinidad and Tobago Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "TN",
+  "a3": "TUN",
+  "num": "788",
+  "name": "Tunisia",
+  "official": "Republic of Tunisia",
+  "flag": "🇹🇳",
+  "region": "Africa",
+  "currencies": [
+   [
+    "TND",
+    "Tunisian Dinar"
+   ]
+  ]
+ },
+ {
+  "a2": "TR",
+  "a3": "TUR",
+  "num": "792",
+  "name": "Türkiye",
+  "official": "Republic of Türkiye",
+  "flag": "🇹🇷",
+  "region": "Europe",
+  "currencies": [
+   [
+    "TRY",
+    "Turkish Lira"
+   ]
+  ]
+ },
+ {
+  "a2": "TV",
+  "a3": "TUV",
+  "num": "798",
+  "name": "Tuvalu",
+  "official": "Tuvalu",
+  "flag": "🇹🇻",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "AUD",
+    "Australian Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "TW",
+  "a3": "TWN",
+  "num": "158",
+  "name": "Taiwan",
+  "official": "Taiwan, Province of China",
+  "flag": "🇹🇼",
+  "region": "Asia",
+  "currencies": [
+   [
+    "TWD",
+    "New Taiwan Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "TZ",
+  "a3": "TZA",
+  "num": "834",
+  "name": "Tanzania",
+  "official": "United Republic of Tanzania",
+  "flag": "🇹🇿",
+  "region": "Africa",
+  "currencies": [
+   [
+    "TZS",
+    "Tanzanian Shilling"
+   ]
+  ]
+ },
+ {
+  "a2": "UG",
+  "a3": "UGA",
+  "num": "800",
+  "name": "Uganda",
+  "official": "Republic of Uganda",
+  "flag": "🇺🇬",
+  "region": "Africa",
+  "currencies": [
+   [
+    "UGX",
+    "Uganda Shilling"
+   ]
+  ]
+ },
+ {
+  "a2": "UA",
+  "a3": "UKR",
+  "num": "804",
+  "name": "Ukraine",
+  "official": "Ukraine",
+  "flag": "🇺🇦",
+  "region": "Europe",
+  "currencies": [
+   [
+    "UAH",
+    "Hryvnia"
+   ]
+  ]
+ },
+ {
+  "a2": "UM",
+  "a3": "UMI",
+  "num": "581",
+  "name": "United States Minor Outlying Islands",
+  "official": "United States Minor Outlying Islands",
+  "flag": "🇺🇲",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "UY",
+  "a3": "URY",
+  "num": "858",
+  "name": "Uruguay",
+  "official": "Eastern Republic of Uruguay",
+  "flag": "🇺🇾",
+  "region": "America",
+  "currencies": [
+   [
+    "UYU",
+    "Peso Uruguayo"
+   ]
+  ]
+ },
+ {
+  "a2": "US",
+  "a3": "USA",
+  "num": "840",
+  "name": "United States",
+  "official": "United States of America",
+  "flag": "🇺🇸",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "UZ",
+  "a3": "UZB",
+  "num": "860",
+  "name": "Uzbekistan",
+  "official": "Republic of Uzbekistan",
+  "flag": "🇺🇿",
+  "region": "Asia",
+  "currencies": [
+   [
+    "UZS",
+    "Uzbekistan Sum"
+   ]
+  ]
+ },
+ {
+  "a2": "VA",
+  "a3": "VAT",
+  "num": "336",
+  "name": "Holy See (Vatican City State)",
+  "official": "Holy See (Vatican City State)",
+  "flag": "🇻🇦",
+  "region": "Europe",
+  "currencies": [
+   [
+    "EUR",
+    "Euro"
+   ]
+  ]
+ },
+ {
+  "a2": "VC",
+  "a3": "VCT",
+  "num": "670",
+  "name": "Saint Vincent and the Grenadines",
+  "official": "Saint Vincent and the Grenadines",
+  "flag": "🇻🇨",
+  "region": "America",
+  "currencies": [
+   [
+    "XCD",
+    "East Caribbean Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "VE",
+  "a3": "VEN",
+  "num": "862",
+  "name": "Venezuela",
+  "official": "Bolivarian Republic of Venezuela",
+  "flag": "🇻🇪",
+  "region": "America",
+  "currencies": [
+   [
+    "VES",
+    "Bolívar Soberano"
+   ]
+  ]
+ },
+ {
+  "a2": "VG",
+  "a3": "VGB",
+  "num": "092",
+  "name": "Virgin Islands, British",
+  "official": "British Virgin Islands",
+  "flag": "🇻🇬",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "VI",
+  "a3": "VIR",
+  "num": "850",
+  "name": "Virgin Islands, U.S.",
+  "official": "Virgin Islands of the United States",
+  "flag": "🇻🇮",
+  "region": "America",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ]
+  ]
+ },
+ {
+  "a2": "VN",
+  "a3": "VNM",
+  "num": "704",
+  "name": "Vietnam",
+  "official": "Socialist Republic of Viet Nam",
+  "flag": "🇻🇳",
+  "region": "Asia",
+  "currencies": [
+   [
+    "VND",
+    "Dong"
+   ]
+  ]
+ },
+ {
+  "a2": "VU",
+  "a3": "VUT",
+  "num": "548",
+  "name": "Vanuatu",
+  "official": "Republic of Vanuatu",
+  "flag": "🇻🇺",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "VUV",
+    "Vatu"
+   ]
+  ]
+ },
+ {
+  "a2": "WF",
+  "a3": "WLF",
+  "num": "876",
+  "name": "Wallis and Futuna",
+  "official": "Wallis and Futuna",
+  "flag": "🇼🇫",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "XPF",
+    "CFP Franc"
+   ]
+  ]
+ },
+ {
+  "a2": "WS",
+  "a3": "WSM",
+  "num": "882",
+  "name": "Samoa",
+  "official": "Independent State of Samoa",
+  "flag": "🇼🇸",
+  "region": "Pacific",
+  "currencies": [
+   [
+    "WST",
+    "Tala"
+   ]
+  ]
+ },
+ {
+  "a2": "YE",
+  "a3": "YEM",
+  "num": "887",
+  "name": "Yemen",
+  "official": "Republic of Yemen",
+  "flag": "🇾🇪",
+  "region": "Asia",
+  "currencies": [
+   [
+    "YER",
+    "Yemeni Rial"
+   ]
+  ]
+ },
+ {
+  "a2": "ZA",
+  "a3": "ZAF",
+  "num": "710",
+  "name": "South Africa",
+  "official": "Republic of South Africa",
+  "flag": "🇿🇦",
+  "region": "Africa",
+  "currencies": [
+   [
+    "ZAR",
+    "Rand"
+   ]
+  ]
+ },
+ {
+  "a2": "ZM",
+  "a3": "ZMB",
+  "num": "894",
+  "name": "Zambia",
+  "official": "Republic of Zambia",
+  "flag": "🇿🇲",
+  "region": "Africa",
+  "currencies": [
+   [
+    "ZMW",
+    "Zambian Kwacha"
+   ]
+  ]
+ },
+ {
+  "a2": "ZW",
+  "a3": "ZWE",
+  "num": "716",
+  "name": "Zimbabwe",
+  "official": "Republic of Zimbabwe",
+  "flag": "🇿🇼",
+  "region": "Africa",
+  "currencies": [
+   [
+    "USD",
+    "US Dollar"
+   ],
+   [
+    "ZWG",
+    "ZWG"
+   ]
+  ]
+ }
+]

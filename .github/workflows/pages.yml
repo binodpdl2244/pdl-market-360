@@ -1,0 +1,16 @@
+name: Fetch data and deploy
+on: {push: {branches: [main]}, schedule: [{cron: '15 3 * * 1'}], workflow_dispatch: {}}
+permissions: {contents: read, pages: write, id-token: write}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl==3.1.5 && python scripts/fetch.py
+        env:
+          KALIMATI_ENABLED: ${{ vars.KALIMATI_ENABLED }}
+          SITE_URL: https://binodpdl2244.github.io/pdl-market-360/
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: .}
+      - uses: actions/deploy-pages@v4
